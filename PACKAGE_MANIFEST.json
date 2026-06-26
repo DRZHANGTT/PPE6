@@ -1,0 +1,58 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 72
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 112
+  },
+  {
+    "path": "app.py",
+    "bytes": 39040
+  },
+  {
+    "path": "example_input_output.csv",
+    "bytes": 1177
+  },
+  {
+    "path": "final_model.pkl",
+    "bytes": 42105
+  },
+  {
+    "path": "GITHUB_UPLOAD_CHECKLIST.md",
+    "bytes": 1252
+  },
+  {
+    "path": "global_feature_importance.csv",
+    "bytes": 458
+  },
+  {
+    "path": "model_features.json",
+    "bytes": 331
+  },
+  {
+    "path": "preprocessing_pipeline.pkl",
+    "bytes": 23799
+  },
+  {
+    "path": "README.md",
+    "bytes": 4065
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 43
+  },
+  {
+    "path": "risk_thresholds.json",
+    "bytes": 576
+  },
+  {
+    "path": "variable_dictionary.csv",
+    "bytes": 1726
+  },
+  {
+    "path": "PACKAGE_MANIFEST.json",
+    "bytes": 911
+  }
+]

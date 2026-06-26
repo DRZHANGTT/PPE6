@@ -1,0 +1,14 @@
+{
+  "model_features": [
+    "cpb_time_min",
+    "GFR",
+    "surgical_atrial_fibrillation_ablation",
+    "aortic_cross_clamp_time_min",
+    "valve_replacement",
+    "atrial_fibrillation_or_flutter",
+    "tricuspid_valvuloplasty",
+    "urea",
+    "left_atrial_diameter",
+    "intraoperative_allogeneic_transfusion"
+  ]
+}

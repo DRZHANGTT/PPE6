@@ -1,0 +1,11 @@
+{
+  "risk_mode": "single_locked_threshold",
+  "decision_threshold": 0.3234786430016844,
+  "threshold_source": "output/manifest.json final_threshold and output/tables/final_model_threshold_metrics_train_selected_threshold.csv",
+  "three_level_thresholds_confirmed": false,
+  "labels": {
+    "below_threshold": "Below selected threshold",
+    "above_threshold": "At or above selected threshold"
+  },
+  "notes": "The latest project artifacts provide one locked binary classification threshold. Low/intermediate/high thresholds were not present and were not invented."
+}

@@ -1,0 +1,11 @@
+variable_name,english_label,chinese_label,unit,variable_type,allowed_values,default_value,min_value,max_value,group,help_text,required
+cpb_time_min,Cardiopulmonary bypass time,,min,continuous,,111.0,0.0,528.0,Intraoperative variables,Total cardiopulmonary bypass duration.,True
+GFR,Estimated glomerular filtration rate,,mL/min/1.73 m2,continuous,,93.15838051580845,2.5,158.7,Laboratory values,Preoperative estimated renal filtration function.,True
+surgical_atrial_fibrillation_ablation,Surgical atrial fibrillation ablation,,,binary,0:No|1:Yes,0.0,0.0,1.0,Intraoperative variables,Whether surgical ablation for atrial fibrillation was performed.,True
+aortic_cross_clamp_time_min,Aortic cross-clamp time,,min,continuous,,76.0,0.0,279.0,Intraoperative variables,Total aortic cross-clamp duration.,True
+valve_replacement,Valve replacement,,,binary,0:No|1:Yes,0.0,0.0,1.0,Intraoperative variables,Any valve replacement procedure.,True
+atrial_fibrillation_or_flutter,Atrial fibrillation or flutter,,,binary,0:No|1:Yes,0.0,0.0,1.0,Preoperative status,Preoperative atrial fibrillation or flutter.,True
+tricuspid_valvuloplasty,Tricuspid valvuloplasty,,,binary,0:No|1:Yes,0.0,0.0,1.0,Intraoperative variables,Whether tricuspid valve repair was performed.,True
+urea,Blood urea,,mmol/L,continuous,,6.3,1.93,46.65,Laboratory values,Preoperative blood urea value.,True
+left_atrial_diameter,Left atrial diameter,,mm,continuous,,43.0,20.0,138.0,Echocardiography,Preoperative echocardiographic left atrial diameter.,True
+intraoperative_allogeneic_transfusion,Intraoperative allogeneic transfusion,,,binary,0:No|1:Yes,1.0,0.0,1.0,Intraoperative variables,Whether allogeneic blood product transfusion occurred intraoperatively.,True
